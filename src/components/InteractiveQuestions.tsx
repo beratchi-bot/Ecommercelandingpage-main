@@ -4,22 +4,22 @@ import { useState, useRef } from "react";
 const questions = [
   {
     id: 1,
-    question: "Qual é o meu tipo de conserva?",
+    question: " Qual é o meu tipo de conserva?",
     targetId: "quiz-section"
   },
   {
     id: 2,
-    question: "Como encontrar a prenda perfeita?",
+    question: " Como encontrar a prenda perfeita?",
     targetId: "emotions-section"
   },
   {
     id: 3,
-    question: "Precisas de inspiração para o jantar?",
+    question: " Precisas de inspiração para o jantar?",
     targetId: "recipes-section"
   },
   {
     id: 4,
-    question: "Preferes que te surpreendamos?",
+    question: " Preferes que te surpreendamos?",
     targetId: "surprise-section"
   },
 ];

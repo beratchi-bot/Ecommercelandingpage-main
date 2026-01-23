@@ -32,7 +32,7 @@ function Frame() {
 
 function LayoutCopy() {
   return (
-    <div className="h-[246px] overflow-clip relative shrink-0 w-[1910px]" data-name="LayoutCopy">
+    <div className="h-[400px] overflow-clip relative shrink-0 w-[1910px]" data-name="LayoutCopy">
       <motion.div
         initial={{ opacity: 0, x: -100 }}
         animate={{ opacity: 1, x: 0 }}
@@ -50,7 +50,6 @@ function LayoutCopy() {
         transition={{ duration: 1, delay: 0.8 }}
         className="absolute font-['Boing',sans-serif] leading-[30.236px] left-[-69.97px] not-italic text-[32.396px] text-white top-[246.21px] tracking-[0.324px] w-[209.06px] whitespace-pre-wrap"
       >
-        com Poveira
       </motion.p>
     </div>
   );
