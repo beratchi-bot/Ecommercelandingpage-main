@@ -85,7 +85,7 @@ export function InteractiveHero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 1 }}
             className="absolute bottom-0 left-16 text-white text-left"
-            style={{ fontFamily: 'Boing GD, sans-serif', fontSize: '3rem', marginLeft: '30px', marginBottom: '30px', lineHeight: '1.2', whiteSpace: 'pre-wrap' } as React.CSSProperties}
+            style={{ fontFamily: 'Boing GD, sans-serif', fontSize: '4.7rem', marginLeft: '30px', marginBottom: '30px', lineHeight: '1.2', whiteSpace: 'pre-wrap' } as React.CSSProperties}
           >
             Inspira-te <br></br>
             com Poveira
